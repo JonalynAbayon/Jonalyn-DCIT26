@@ -1,0 +1,142 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d62d7c;
+    color: white;
+    padding: 20px 100px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #E5E7EB;
+}
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fd97d6;
+    color: white;
+    padding: 80px 100px;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 400px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.hero p {
+    color: #E5E7EB;
+}
+
+.hero button {
+    margin-top: 10px;
+    padding: 8px 20px;
+    background: #ffaef1;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-img {
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+.info {
+    text-align: center;
+    padding: 50px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.box img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #ff1188;
+}
+
+.box p {
+    margin-top: 10px;
+}
+
+
+.quote {
+    background: #ffa0db;
+    padding: 60px 150px;
+    font-style: italic;
+}
+
+.author {
+    text-align: right;
+    font-weight: bold;
+}
+
+
+.cta {
+    padding: 60px;
+}
+
+.cta-box {
+    background: #fa58d7;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    border-radius: 10px;
+}
+
+.cta button {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.footer {
+    background: #b422a8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
