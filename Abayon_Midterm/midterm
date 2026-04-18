@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jonalyn Abayon | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="navbar">
+  <div class="container nav">
+    <h2 class="logo">Jonalyn Abayon</h2>
+
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<section id="home" class="hero">
+  <div class="hero-box">
+
+    <img src="talaaaaa.jpg" class="profile">
+
+    <h1 id="typing"></h1>
+    <p class="subtitle">Aspiring Web Developer</p>
+
+    <div class="btns">
+      <button onclick="scrollToSection('projects')">View Projects</button>
+
+      <a href="Jonalyn_Abayon_CV.pdf" download>
+        <button class="outline">Download CV</button>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>I am Jonalyn Abayon, passionate about creating modern and responsive websites.</p>
+</section>
+
+
+<section id="projects" class="section dark">
+  <h2>My Projects</h2>
+
+  <div class="grid">
+
+    <div class="card" onclick="openModal('project1.jpg','Portfolio Website')">
+      <img src="project1.PNG">
+      <h3>Sign up system</h3>
+    </div>
+
+    <div class="card" onclick="openModal('project2.jpg','Login System')">
+      <img src="project2.PNG">
+      <h3>Bootstarp layout</h3>
+    </div>
+
+    <div class="card" onclick="openModal('project3.jpg','JavaScript App')">
+      <img src="project3.PNG">
+      <h3>Contact form</h3>
+    </div>
+
+    <div class="card" onclick="openModal('project4.jpg','UI Design')">
+      <img src="project4.PNG">
+      <h3>Calculator</h3>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="resume" class="section">
+  <h2>Resume</h2>
+
+  <img src="resume.jpg" download>
+    <button>Download CV</button>
+  </a>
+</section>
+
+
+<section id="contact" class="section dark">
+  <h2>Contact Me</h2>
+
+  <form id="form">
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© jonabellsabayon66@gmail.com</p>
+</footer>
+
+
+<div id="modal">
+  <span onclick="closeModal()">✖</span>
+  <img id="modalImg">
+  <h3 id="modalTitle"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
